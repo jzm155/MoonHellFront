@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .line {
+            position: absolute;
+            background: #666;
+        }
+        ::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1f2937; /* gray-800 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4b5563; /* gray-600 */
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280; /* gray-500 */
+  cursor: grab;
+}
+    </style>
+</head>
+<body>
+    <div class="flex flex-col h-screen w-screen bg-white-500 text-white font-bold">
+        <div class="flex h-32 w-full overflow-y-visible">
+            <div class="bg-slate-900 h-32 w-1/5 min-w-32 border-2 border-amber-400">
+                <div class="bg-gradient-to-t from-slate-900 via-gray-700 to-slate-900 flex w-full justify-center items-center">
+                    <div class="flex w-8 justify-center border-1" border-gray-100>
+                        10
+                    </div>
+                    <div class="flex w-full justify-center">
+                        Username
+                    </div>
+                </div>
+                <div class="flex">
+                    <div class="w-1/2 ml-1">Elf</div>
+                    <div class="flex w-1/2 justify-end mr-1">Mage</div>
+                </div>
+                <div class="flex flex-col">
+                    <div class="flex bg-green-500 justify-center">100/100</div>
+                    <div class="flex bg-blue-500 justify-center">100/100</div>
+                </div>
+                <div class="flex justify-center items-center gap-2">
+                    <div class="">100%</div>
+                    <div class="flex w-full h-1 bg-pink-500"></div>
+                    <div></div>
+                </div>
+            </div>
+            <div class="flex flex-auto flex-row-reverse h-12 overflow-y-visible relative">
+                    <img src="img-teste.png" class="w-[125px] h-[125px]
+                    2xl:w-[250px] 2xl:h-[250px] 
+                    xl:w-[200px] xl:h-[200px] 
+                    lg:w-[150px] lg:h-[150px]
+                    md:w-[125px] md:h-[125px] 
+                    sm:w-[100px] sm:h-[100px]" />
+            </div>
+        </div>
+        <div class="flex w-full flex-1 bg-white items-center justify-center">
+            <div class="flex w-full flex-1 bg-white items-center justify-center">
+                <!-- Item Modal -->
+                <div id="modalItem" class="hidden fixed bg-slate-900 flex items-center justify-center w-[320px] h-[420px]">
+                    <div class="bg-gray-700 opacity-80 p-6 rounded-lg relative w-full h-full">
+                        <button id="fecharItem"
+                                class="absolute top-0 right-1 text-xl font-bold text-red-700 hover:text-amber-400">
+                            x
+                        </button>
+                        <div class="grid grid-cols-6 gap-1 p-1 h-64 overflow-y-scroll border-2 border-blue-700">
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                            <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- MODAL (comeca escondido) -->
+            <div id="modal" class="hidden fixed bg-slate-900 flex items-center justify-center w-[420px] h-[640px]">
+                <div class="bg-gray-700 opacity-80 p-6 rounded-lg relative w-full h-full">
+                    <button id="fechar"
+                            class="absolute top-0 right-1 text-xl font-bold text-red-700 hover:text-amber-400">
+                        x
+                    </button>
+
+                    <div class="flex flex-col w-full gap-1">
+                        <div class="flex items-center justify-around w-full h-16 ">
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">1</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">2</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">3</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">4</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">5</div>
+                        </div>
+                        <div class="flex items-center justify-around w-full h-16 ">
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">6</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">7</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">8</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">9</div>
+                            <div class="flex items-center justify-center w-12 h-12"></div>
+                        </div>
+                        <div class="flex items-center justify-around w-full h-16 ">
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">10</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">11</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">12</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">13</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">14</div>
+                        </div>
+                        <div class="flex items-center justify-around w-full h-16 ">
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">15</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">16</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">17</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">18</div>
+                            <div class="flex items-center justify-center w-12 h-12 "></div>
+                        </div>
+                        <div class="flex items-center justify-around w-full h-16 ">
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">19</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">20</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">21</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">22</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">23</div>
+                        </div>
+                        <div class="flex items-center justify-around w-full h-16 ">
+                            <div class="flex items-center justify-around w-full h-16 ">
+                                <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">25</div>
+                                <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">26</div>
+                                <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">27</div>
+                                <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">28</div>
+                                <div class="flex items-center justify-center w-12 h-12 "></div>
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-around w-full h-16 ">
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">29</div>
+                            <div class="flex items-center justify-center w-12 h-12"></div>
+                            <div class="flex items-center justify-center w-12 h-12"></div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">30</div>
+                            <div class="flex items-center justify-center w-12 h-12"></div>
+                        </div>
+                        <div class="flex items-center justify-around w-full h-16 ">
+                            <div class="flex items-center justify-center w-12 h-12"></div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">31</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">32</div>
+                            <div class="flex items-center justify-center w-12 h-12"></div>
+                            <div class="flex items-center justify-center w-12 h-12"></div>
+                        </div>
+                        <div class="flex items-center justify-around w-full h-16 ">
+                            <div class="flex items-center justify-center w-12 h-12"></div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">@</div>
+                            <div class="flex items-center justify-center w-12 h-12 border-2 bg-gray-500 hover:border-amber-400 hover:text-amber-400">!</div>
+                            <div class="flex items-center justify-center w-12 h-12"></div>
+                            <div class="flex items-center justify-center w-12 h-12"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- MODAL (comeca escondido) -->
+            <div id="modalChar" class="hidden fixed bg-slate-900 flex items-center justify-center w-[320px] h-[420px]">
+                <div class="bg-gray-700 opacity-80 p-6 rounded-lg relative w-full h-full">
+                    <button id="fecharChar"
+                            class="absolute top-0 right-1 text-xl font-bold text-red-700 hover:text-amber-400">
+                        x
+                    </button>
+                    <div class="grid grid-cols-7 gap-1 w-full gap-x-1">
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 max-h-12 aspect-square"></div>
+                        <div class="aspect-square"></div>
+                        <div class="col-span-3 row-span-5 bg-slate-900 border-2 border-gray-700 "></div>
+                        <div class="aspect-square"></div>
+                        <div class="aspect-square"></div>
+
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        
+                        <div class="aspect-square"></div>
+                        <div class="aspect-square"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="aspect-square"></div>
+                        <div class="aspect-square"></div>
+                        
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        
+                        <div class="bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 aspect-square max-h-12"></div>
+                        <div class="bg-slate-900 col-span-6 border-2 border-gray-700 max-h-12"></div>
+                        </div>
+                </div>
+            </div>
+        </div>
+        <div class="flex flex-col justify-end items-center h-32 w-full bg-white">
+            <div class="grid grid-cols-[repeat(10,48px)] 2xl:grid-cols-[repeat(20,48px)] xl:grid-cols-[repeat(20,48px)] lg:grid-cols-[repeat(10,48px)] md:grid-cols-[repeat(10,48px)] sm:grid-cols-[repeat(10,48px)] justify-start items-center gap-1 bg-slate-900 border-4 border-gray-900">
+                <div class="flex justify-end pr-1 bg- border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">1</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">2</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">3</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">4</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">5</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">6</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">7</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">8</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">9</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">0</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">Alt + 1</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">Alt + 2</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">Alt + 3</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">Alt + 4</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">Alt + 5</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">Alt + 6</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">Alt + 7</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">Alt + 8</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">Alt + 9</div></div>
+                <div class="flex justify-end pr-1 bg-slate-900 border-2 border-gray-700 hover:border-yellow-400 w-12 h-12 text-[10px]"><div class="opacity-40">Alt + 0</div></div>
+            </div>
+            <div class="grid grid-cols-10 w-full h-6 bg-slate-900 border-2 border-gray-900 justify-center items-center gap-2 text-red-700">
+                <div onclick="toggleModalChar()" class="flex justify-center items-center">
+                    <svg class=" hover:text-amber-400" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sword-icon lucide-sword"><path d="m11 19-6-6" /><path d="m5 21-2-2" /><path d="m8 16-4 4" /><path d="M9.5 17.5 21 6V3h-3L6.5 14.5" /></svg>
+                </div>
+                <div onclick="toggleModalItem()" class="flex justify-center items-center">
+                    <svg class=" hover:text-amber-400" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-backpack-icon lucide-backpack"><path d="M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z" /><path d="M8 10h8" /><path d="M8 18h8" /><path d="M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6" /><path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2" /></svg>
+                </div>
+                <div onclick="toggleModal()" class="flex justify-center items-center">
+                    <svg class=" hover:text-amber-400" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-git-fork-icon lucide-git-fork"><circle cx="12" cy="18" r="3" /><circle cx="6" cy="6" r="3" /><circle cx="18" cy="6" r="3" /><path d="M18 9v2c0 .6-.4 1-1 1H7c-.6 0-1-.4-1-1V9" /><path d="M12 12v3" /></svg>
+                </div>
+                <div class="flex justify-center items-center">
+                    <svg class=" hover:text-amber-400" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-paw-print-icon lucide-paw-print"><circle cx="11" cy="4" r="2" /><circle cx="18" cy="8" r="2" /><circle cx="20" cy="16" r="2" /><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z" /></svg>
+                </div>
+                <div class="flex justify-center items-center">
+                    <svg class=" hover:text-amber-400" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-anvil-icon lucide-anvil"><path d="M7 10H6a4 4 0 0 1-4-4 1 1 0 0 1 1-1h4" /><path d="M7 5a1 1 0 0 1 1-1h13a1 1 0 0 1 1 1 7 7 0 0 1-7 7H8a1 1 0 0 1-1-1z" /><path d="M9 12v5" /><path d="M15 12v5" /><path d="M5 20a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3 1 1 0 0 1-1 1H6a1 1 0 0 1-1-1" /></svg>
+                </div>
+                <div class="flex justify-center items-center">
+                    <svg class=" hover:text-amber-400" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-flask-conical-icon lucide-flask-conical"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg>
+                </div>
+                <div class="flex justify-center items-center">
+                </div>
+                <div class="flex justify-center items-center">
+                </div>
+                <div class="flex justify-center items-center">
+                </div>
+                <div class="flex justify-center items-center">
+                    <svg class=" hover:text-amber-400" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings-icon lucide-settings"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" /><circle cx="12" cy="12" r="3" /></svg>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        const modal = document.getElementById("modal");
+        const fechar = document.getElementById("fechar");
+
+        const modalItem = document.getElementById("modalItem");
+        const fecharItem = document.getElementById("fecharItem");
+
+        const modalChar = document.getElementById("modalChar");
+        const fecharChar = document.getElementById("fecharChar");
+
+        function toggleModal() {
+            modal.classList.toggle("hidden");
+        }
+
+        function toggleModalItem() {
+            modalItem.classList.toggle("hidden");
+        }
+
+        function toggleModalChar() {
+            modalChar.classList.toggle("hidden");
+        }
+
+        // Abrir/fechar com K
+        document.addEventListener("keydown", (e) => {
+            if (e.key.toLowerCase() === "k") {
+                toggleModal();
+            }
+        });
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key.toLowerCase() === "i") {
+                toggleModalItem();
+            }
+        });
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key.toLowerCase() === "c") {
+                toggleModalChar();
+            }
+        });
+
+        // Fechar ao clicar no X
+        fechar.addEventListener("click", toggleModal);
+        fecharItem.addEventListener("click", toggleModalItem);
+        fecharChar.addEventListener("click", toggleModalChar);
+    </script>
+</body>
+</html>
