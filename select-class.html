@@ -1,0 +1,372 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Tailwind</title>
+    <script>
+        function openModalWarrior() {
+            var modal = document.getElementById('modalWarrior')
+            var content = document.getElementById('modalContentWarrior')
+
+            modal.classList.remove('opacity-0', 'pointer-events-none')
+            content.classList.remove('scale-90', 'opacity-0')
+            content.classList.add('scale-100', 'opacity-100')
+        }
+
+        function closeModalWarrior() {
+            var modal = document.getElementById('modalWarrior')
+            var content = document.getElementById('modalContentWarrior')
+
+            modal.classList.add('opacity-0', 'pointer-events-none')
+            content.classList.add('scale-90', 'opacity-0')
+            content.classList.remove('scale-100', 'opacity-100')
+        }
+        function openModalMage() {
+            var modal = document.getElementById('modalMage')
+            var content = document.getElementById('modalContentMage')
+
+            modal.classList.remove('opacity-0', 'pointer-events-none')
+            content.classList.remove('scale-90', 'opacity-0')
+            content.classList.add('scale-100', 'opacity-100')
+        }
+
+        function closeModalMage() {
+            var modal = document.getElementById('modalMage')
+            var content = document.getElementById('modalContentMage')
+
+            modal.classList.add('opacity-0', 'pointer-events-none')
+            content.classList.add('scale-90', 'opacity-0')
+            content.classList.remove('scale-100', 'opacity-100')
+        }
+        function openModalMarskman() {
+            var modal = document.getElementById('modalMarskman')
+            var content = document.getElementById('modalContentMarskman')
+
+            modal.classList.remove('opacity-0', 'pointer-events-none')
+            content.classList.remove('scale-90', 'opacity-0')
+            content.classList.add('scale-100', 'opacity-100')
+        }
+
+        function closeModalMarskman() {
+            var modal = document.getElementById('modalMarskman')
+            var content = document.getElementById('modalContentMarskman')
+
+            modal.classList.add('opacity-0', 'pointer-events-none')
+            content.classList.add('scale-90', 'opacity-0')
+            content.classList.remove('scale-100', 'opacity-100')
+        }
+    </script>
+    <style>
+        /* Linhas conectoras personalizadas */
+        .tree ul {
+            padding-top: 20px;
+            position: relative;
+        }
+
+        .tree li {
+            float: left;
+            text-align: center;
+            list-style-type: none;
+            position: relative;
+            padding: 20px 5px 0 5px;
+        }
+            /* Adicionando as linhas verticais com pseudo-elementos */
+            .tree li::before, .tree li::after {
+                content: '';
+                position: absolute;
+                top: 0;
+                right: 50%;
+                border-top: 2px solid #ccc;
+                width: 50%;
+                height: 20px;
+            }
+
+            .tree li::after {
+                right: auto;
+                left: 50%;
+                border-left: 2px solid #ccc;
+            }
+            /* Removendo conectores das extremidades */
+            .tree li:only-child::after, .tree li:only-child::before {
+                display: none;
+            }
+
+            .tree li:only-child {
+                padding-top: 0;
+            }
+
+            .tree li:first-child::before, .tree li:last-child::after {
+                border: 0 none;
+            }
+
+            .tree li:last-child::before {
+                border-right: 2px solid #ccc;
+                border-radius: 0 5px 0 0;
+            }
+
+            .tree li:first-child::after {
+                border-radius: 5px 0 0 0;
+            }
+        /* Linha descendente do pai */
+        .tree ul ul::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            border-left: 2px solid #ccc;
+            width: 0;
+            height: 20px;
+        }
+    </style>
+</head>
+<body class="flex bg-slate-900 w-full h-full">
+    <div class="flex bg-slate-900 w-full h-full">
+        <div onclick="openModalWarrior()" class="flex flex-col items-center bg-slate-900 w-1/3 h-full brightness-50 hover:brightness-100 hover:border border-amber-400 cursor-pointer">
+            <div class="flex justify-center items-center h-full text-amber-400 text-2xl font-bold">WARRIOR</div>
+        </div>
+        <div onclick="openModalMage()" class="flex flex-col items-center bg-slate-900 w-1/3 h-full brightness-50 hover:brightness-100 hover:border border-amber-400 cursor-pointer">
+            <div class="flex justify-center items-center h-full text-amber-400 text-2xl font-bold">MAGE</div>
+        </div>
+        <div onclick="openModalMarskman()" class="flex flex-col items-center bg-slate-900 w-1/3 h-full brightness-50 hover:brightness-100 hover:border border-amber-400 cursor-pointer">
+            <div class="flex justify-center items-center h-full text-amber-400 text-2xl font-bold">MARSKMAN</div>
+        </div>
+    </div>
+    <!--MODAL Warrior-->
+    <div id="modalWarrior"
+         class="fixed inset-0 flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300">
+        <!-- Conteúdo -->
+        <div id="modalContentWarrior"
+             class="flex flex-col h-96 w-[950px] justify-between bg-slate-900 border border-amber-400 rounded-xl transform scale-90 opacity-0 transition-all duration-300">
+            <div class="tree flex justify-center items-center h-full">
+                <ul>
+                    <li>
+                        <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                            <p class="flex justify-center items-center font-bold text-amber-400 h-full">Warrior</p>
+                        </div>
+                        <ul>
+                            <li>
+                                <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                    <p class="flex justify-center items-center font-bold text-amber-400 h-full">Figther</p>
+                                </div>
+                                <ul>
+                                    <li>
+                                        <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                            <p class="flex justify-center items-center font-bold text-amber-400 h-full">Swordman</p>
+                                        </div>
+                                        <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                            <p class="flex justify-center items-center font-bold text-amber-400 h-full">Lancerman</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                    <p class="flex justify-center items-center font-bold text-amber-400 h-full">AxeMan</p>
+                                </div>
+                                <ul>
+                                    <li>
+                                        <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                            <p class="flex justify-center items-center font-bold text-amber-400 h-full">Berserker</p>
+                                        </div>
+                                        <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                            <p class="flex justify-center items-center font-bold text-amber-400 h-full">Champion</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li>
+                                <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                    <p class="flex justify-center items-center font-bold text-amber-400 h-full">Knight</p>
+                                </div>
+                                <ul>
+                                    <li>
+                                        <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                            <p class="flex justify-center items-center font-bold text-amber-400 h-full">Paladin</p>
+                                        </div>
+                                        <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                            <p class="flex justify-center items-center font-bold text-amber-400 h-full">Templar</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="flex justify-end gap-x-3 p-2">
+                <button onclick="closeModalWarrior()"
+                        class="w-32 px-4 py-2 bg-green-500 text-white rounded-md hover:bg-green-600 transition">
+                    Confirmar
+                </button>
+                <button onclick="closeModalWarrior()"
+                        class="w-32 px-4 py-2 bg-red-500 text-white rounded-md hover:bg-red-600 transition">
+                    Fechar
+                </button>
+
+            </div>
+        </div>
+    </div>
+
+    <!--FIM DO MODAL-->
+    <!--MODAL Mage-->
+    <div id="modalMage"
+         class="fixed inset-0 flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300">
+        <!-- Conteúdo -->
+        <div id="modalContentMage"
+             class="flex flex-col h-96 w-[1440px] justify-between bg-slate-900 border border-amber-400 rounded-xl transform scale-90 opacity-0 transition-all duration-300">
+            <div class="flex flex-col items-center bg-slate-900">
+                <div class="tree flex justify-center items-center h-full">
+                    <ul>
+                        <li>
+                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">Mage</p>
+                            </div>
+                            <ul>
+                                <li>
+                                    <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                        <p class="flex justify-center items-center font-bold text-amber-400 h-full">Elemental</p>
+                                    </div>
+                                    <ul>
+                                        <li>
+                                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">Fire Mage</p>
+                                            </div>
+                                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">Ice Mage</p>
+                                            </div>
+                                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">Storm Mage</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                        <p class="flex justify-center items-center font-bold text-amber-400 h-full">Necromancer</p>
+                                    </div>
+                                    <ul>
+                                        <li>
+                                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">Void Mage</p>
+                                            </div>
+                                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">Dark Mage</p>
+                                            </div>
+                                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">Chaos Mage</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-3 rounded-lg shadow-md">
+                                        <p class="flex justify-center items-center font-bold text-amber-400 h-full">Kahuna</p>
+                                    </div>
+                                    <ul>
+                                        <li>
+                                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">Druid</p>
+                                            </div>
+                                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">Guardian</p>
+                                            </div>
+                                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">Shaman</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="flex justify-end gap-x-3 p-2">
+                <button onclick="closeModalMage()"
+                        class="w-32 px-4 py-2 bg-green-500 text-white rounded-md hover:bg-green-600 transition">
+                    Confirmar
+                </button>
+                <button onclick="closeModalMage()"
+                        class="w-32 px-4 py-2 bg-red-500 text-white rounded-md hover:bg-red-600 transition">
+                    Fechar
+                </button>
+
+            </div>
+        </div>
+    </div>
+
+    <!--FIM DO MODAL-->
+    <!--MODAL Marskman-->
+    <div id="modalMarskman"
+         class="fixed inset-0 flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300">
+        <!-- Conteúdo -->
+        <div id="modalContentMarskman"
+             class="flex flex-col justify-between h-96 bg-slate-900 border border-amber-400 transform scale-90 opacity-0 transition-all duration-300">
+            <div class="flex flex-col items-center bg-slate-900">
+                <div class="tree flex justify-center items-start">
+                    <ul>
+                        <li>
+                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">Marskman</p>
+                            </div>
+                            <ul>
+                                <li>
+                                    <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                        <p class="flex justify-center items-center font-bold text-amber-400 h-full">Archer</p>
+                                    </div>
+                                    <ul>
+                                        <li>
+                                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">Ranger</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                        <p class="flex justify-center items-center font-bold text-amber-400 h-full">CrossBow</p>
+                                    </div>
+                                    <ul>
+                                        <li>
+                                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">Hunter</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-3 rounded-lg shadow-md">
+                                        <p class="flex justify-center items-center font-bold text-amber-400 h-full">Gunslinger</p>
+                                    </div>
+                                    <ul>
+                                        <li>
+                                            <div class="inline-block bg-slate-900 border-2 border-amber-400 h-8 px-4 rounded-lg shadow-md">
+                                                <p class="flex justify-center items-center font-bold text-amber-400 h-full">DeadShot</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="flex justify-end gap-x-3 p-2">
+                <button onclick="closeModalMarskman()"
+                        class="w-32 px-4 py-2 bg-green-500 text-white rounded-md hover:bg-green-600 transition">
+                    Confirmar
+                </button>
+                <button onclick="closeModalMarskman()"
+                        class="w-32 px-4 py-2 bg-red-500 text-white rounded-md hover:bg-red-600 transition">
+                    Fechar
+                </button>
+
+            </div>
+        </div>
+    </div>
+
+    <!--FIM DO MODAL-->
+</body>
+</html>
